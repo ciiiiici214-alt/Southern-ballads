@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Guo Shang: a soldier remembers home. A story from the Nine Songs.">
+    <title>Guo Shang - Southern Ballads</title>
+    <link rel="stylesheet" href="style.css?v=20261130-guoshang">
+</head>
+<body class="guoshang-story">
+    <!-- Native radio states keep the introduction entirely in HTML and CSS. -->
+    <input class="intro-state visually-hidden" type="radio" name="gs-introduction" id="gs-intro-1" aria-label="Introduction, sentence 1 of 4" aria-describedby="gs-intro-help" checked>
+    <input class="intro-state visually-hidden" type="radio" name="gs-introduction" id="gs-intro-2" aria-label="Introduction, sentence 2 of 4" aria-describedby="gs-intro-help">
+    <input class="intro-state visually-hidden" type="radio" name="gs-introduction" id="gs-intro-3" aria-label="Introduction, sentence 3 of 4" aria-describedby="gs-intro-help">
+    <input class="intro-state visually-hidden" type="radio" name="gs-introduction" id="gs-intro-4" aria-label="Introduction, sentence 4 of 4" aria-describedby="gs-intro-help">
+    <input class="intro-state visually-hidden" type="radio" name="gs-introduction" id="gs-intro-5" aria-label="Guo Shang, ready to read" aria-describedby="gs-intro-help">
+    <p id="gs-intro-help" class="visually-hidden">Click each sentence to continue. With a keyboard, focus the introduction and use the arrow keys. After the fourth sentence, scroll down to read the story.</p>
+
+    <header class="story-header">
+        <a href="ninesongs.html" class="series-title">The Nine Songs</a>
+        <p>Guo Shang</p>
+    </header>
+
+    <button class="chapter-tab" type="button" popovertarget="chapter-menu" aria-label="Open chapters">THE NINE SONGS · CHAPTERS</button>
+    <aside class="chapter-drawer" id="chapter-menu" popover aria-label="Chapters">
+        <button class="drawer-close" type="button" popovertarget="chapter-menu" popovertargetaction="hide" aria-label="Close chapters">×</button>
+        <nav aria-label="The Nine Songs chapters">
+            <a href="XiangJun Story.html" class="chapter-link"><span>Xiang Jun</span></a>
+            <a href="XiangFuren.html" class="chapter-link"><span>Xiang Furen</span></a>
+            <a href="ShanGui.html" class="chapter-link"><span>Shan Gui</span></a>
+            <a href="GuoShang.html" class="chapter-link" aria-current="page"><span>Guo Shang</span><small class="chapter-status">reading<span class="reading-dots" aria-hidden="true"><span>.</span><span>.</span><span>.</span></span></small></a>
+        </nav>
+    </aside>
+
+    <main>
+        <section class="story-introduction" aria-label="Introduction to Guo Shang">
+            <label class="intro-card intro-card--1 lift-text" for="gs-intro-2">
+                <span class="intro-line lift-line">I once had a name, just like you.</span>
+                <span class="intro-hint">Click to continue <span aria-hidden="true">·</span> 01 / 04</span>
+            </label>
+            <label class="intro-card intro-card--2 lift-text" for="gs-intro-3">
+                <span class="intro-line lift-line">I had a home, and someone waiting for me.</span>
+                <span class="intro-hint">Click to continue <span aria-hidden="true">·</span> 02 / 04</span>
+            </label>
+            <label class="intro-card intro-card--3 lift-text" for="gs-intro-4">
+                <span class="intro-line lift-line">I left home that morning, thinking I would return.</span>
+                <span class="intro-hint">Click to continue <span aria-hidden="true">·</span> 03 / 04</span>
+            </label>
+            <label class="intro-card intro-card--4 lift-text" for="gs-intro-5">
+                <span class="intro-line lift-line">Now, they call me a hero. But I would rather have been a man who made it home.</span>
+                <span class="intro-hint">Click to continue <span aria-hidden="true">·</span> 04 / 04</span>
+            </label>
+            <div class="intro-card intro-card--5">
+                <h1>Guo Shang</h1>
+                <a class="begin-reading lift-text" href="#story"><span class="lift-line">We never made it home.<br>May you always have a home to return to.</span><span class="scroll-hint">Scroll to read ↓</span></a>
+            </div>
+        </section>
+
+        <article class="story-content" id="story" aria-label="The story of Guo Shang">
+<section class="story-scene gs-scene gs-scene--1" aria-label="Scene 1"><p class="story-copy lift-text" tabindex="0"><span class="lift-line">My mother woke up earlier than I did that morning. She straightened my clothes and packed some food into my bag.</span><span class="lift-line">I laughed and asked why she was packing so much.</span><span class="lift-line">I was going to war, not on a business trip.</span></p><figure class="story-picture"><img src="image/Guoshang1.png" width="555" height="121" alt="A soldier’s eyes before the battle" loading="lazy" decoding="async"></figure><p class="story-copy lift-text" tabindex="0"><span class="lift-line">She didn’t laugh. She simply asked me to come home soon.</span></p></section>
+<section class="story-scene gs-scene gs-scene--2" aria-label="Scene 2"><p class="story-copy lift-text" tabindex="0"><span class="lift-line">We put on our armour, carried our weapons, and marched towards the battlefield. The young man beside me looked even younger than I was.</span><span class="lift-line">“Do you think we’ll make it home?” he asked.</span><span class="lift-line">“Of course,” I told him.</span><span class="lift-line">But I didn’t really know.</span><span class="lift-line">Before that day, I thought brave people were never afraid. Then I realised that everyone feels fear. We simply had families and homes behind us that we wanted to protect.</span></p><figure class="story-picture"><img src="image/Guoshang2.png" width="411" height="136" alt="Soldiers and horses advancing toward a fortress" loading="lazy" decoding="async"></figure></section>
+<section class="story-scene gs-scene gs-scene--3" aria-label="Scene 3"><figure class="story-picture"><img src="image/Guoshang3.png" width="435" height="162" alt="A warrior surrounded by the fallen on the battlefield" loading="lazy" decoding="async"></figure><p class="story-copy lift-text" tabindex="0"><span class="lift-line">The war drums began to sound.</span><span class="lift-line">Shouts filled the air. The ground shook beneath the chariots, and arrows fell like rain.</span><span class="lift-line">I could no longer hear what the people beside me were saying. I had no idea when the battle would end.</span><span class="lift-line">All I remember is that someone who had spoken to me that morning was now lying on the ground.</span></p></section>
+<section class="story-scene gs-scene gs-scene--4" aria-label="Scene 4"><p class="story-copy lift-text" tabindex="0"><span class="lift-line">Our chariot was broken, and our horses had fallen. Fewer and fewer people remained beside me, but the war drums continued to sound.</span><span class="lift-line">Suddenly, I remembered the food my mother had packed for me.</span><span class="lift-line">I hadn’t even had a chance to eat it.</span><span class="lift-line">I thought of the tree outside our home, the familiar paths, and even the ordinary days I once found boring.</span><span class="lift-line">If I could go home, I would never complain about my mother’s nagging again.</span><span class="lift-line">But I knew I might never have that chance.</span></p><figure class="story-picture"><img src="image/Guoshang4.png" width="348" height="135" alt="Abandoned armour amid smoke and broken weapons" loading="lazy" decoding="async"></figure></section>
+<section class="story-scene gs-scene gs-scene--5" aria-label="Scene 5"><p class="story-copy lift-text" tabindex="0"><span class="lift-line">Eventually, the war drums fell silent.</span><span class="lift-line">Everything became quiet. Only the wind moved through the fallen banners.</span><span class="lift-line">I lay upon the earth and looked at the sky. It looked just like the sky above my hometown.</span><span class="lift-line">I wondered whether my mother had finished preparing dinner.</span><span class="lift-line">I wondered whether she would stand at the doorway, waiting for someone who would never return.</span><span class="lift-line">I’m sorry, Mother.</span><span class="lift-line">This time, I cannot keep my promise.</span></p><figure class="story-picture"><img src="image/Guoshang5.png" width="340" height="222" alt="A sword standing among the battlefield grasses" loading="lazy" decoding="async"></figure></section>
+<p class="farewell lift-text" tabindex="0"><span class="lift-line">We never made it home.</span><span class="lift-line">May you always have a home to return to.</span></p><figure class="final-illustration final-picture"><img src="image/Guoshang6.jpg" width="1320" height="1422" alt="Li Shaowen’s illustration of warriors and horses for the Nine Songs" loading="lazy" decoding="async"><figcaption>Li Shaowen<br>Illustrations to the Nine Songs</figcaption></figure><p class="closing-title" aria-hidden="true">Guo Shang</p></article>
+    </main>
+
+    <div class="sound-dock" role="group" aria-labelledby="sound-label">
+        <span class="sound-label" id="sound-label">Sound</span>
+        <!-- Temporary soundtrack; replace with the Guo Shang recording when available; playback stays on this page. -->
+        <audio id="background-music" aria-label="Guo Shang music: play or pause" aria-describedby="sound-help" loop controls preload="none">
+            <source src="Music/XiangFuren-Music.mp3" type="audio/mpeg">
+            Your browser does not support audio playback.
+        </audio>
+        <span id="sound-help" class="visually-hidden">Use the play or pause button next to Sound to turn the music on or off.</span>
+    </div>
+    <a class="back-link" href="ninesongs.html#guo-shang" aria-label="Back to The Nine Songs"><span aria-hidden="true">⟵</span></a>
+</body>
+</html>
