@@ -1271,9 +1271,9 @@ body.xiangfuren-story {
 }
 
 /* Responsive page geometry: content shrinks/reflows instead of widening the document. */
-:is(.home-page, .ninesongs-page, .folktales-page) > main,
-:is(.home-page, .ninesongs-page, .folktales-page) > footer { width: 100%; max-width: 100%; }
-:is(.home-page, .ninesongs-page, .folktales-page) .site-header {
+:is(.home-page, .ninesongs-page, .folktales-page, .nursery-page) > main,
+:is(.home-page, .ninesongs-page, .folktales-page, .nursery-page) > footer { width: 100%; max-width: 100%; }
+:is(.home-page, .ninesongs-page, .folktales-page, .nursery-page) .site-header {
     position: sticky;
     inset: 0 auto auto 0;
     width: 100%;
@@ -1287,22 +1287,22 @@ body.xiangfuren-story {
     z-index: 10;
     animation: header-arrive .65s ease both;
 }
-:is(.home-page, .ninesongs-page, .folktales-page) .logo { max-width: 100%; gap: clamp(6px, 1.2vw, 12px); }
-:is(.home-page, .ninesongs-page, .folktales-page) .logo small { font-size: clamp(18px, 3vw, 30px); }
-:is(.home-page, .ninesongs-page, .folktales-page) .logo span { font-size: clamp(20px, 3.2vw, 32px); line-height: .95; }
-:is(.home-page, .ninesongs-page, .folktales-page) .nav {
+:is(.home-page, .ninesongs-page, .folktales-page, .nursery-page) .logo { max-width: 100%; gap: clamp(6px, 1.2vw, 12px); }
+:is(.home-page, .ninesongs-page, .folktales-page, .nursery-page) .logo small { font-size: clamp(18px, 3vw, 30px); }
+:is(.home-page, .ninesongs-page, .folktales-page, .nursery-page) .logo span { font-size: clamp(20px, 3.2vw, 32px); line-height: .95; }
+:is(.home-page, .ninesongs-page, .folktales-page, .nursery-page) .nav {
     max-width: 100%;
     padding: 0;
     flex-wrap: wrap;
     gap: 10px clamp(10px, 2.5vw, 30px);
 }
-:is(.home-page, .ninesongs-page, .folktales-page) .nav :is(a, button, .lang-label) {
+:is(.home-page, .ninesongs-page, .folktales-page, .nursery-page) .nav :is(a, button, .lang-label) {
     font-size: clamp(12px, 1.5vw, 16px);
     white-space: nowrap;
     transition: color .25s ease, translate .25s ease;
 }
-:is(.home-page, .ninesongs-page, .folktales-page) .nav :is(a, button):hover,
-:is(.home-page, .ninesongs-page, .folktales-page) .nav :is(a, button):focus-visible { color: #777; translate: 0 -2px; }
+:is(.home-page, .ninesongs-page, .folktales-page, .nursery-page) .nav :is(a, button):hover,
+:is(.home-page, .ninesongs-page, .folktales-page, .nursery-page) .nav :is(a, button):focus-visible { color: #777; translate: 0 -2px; }
 @keyframes header-arrive {
     from { opacity: 0; translate: 0 -8px; }
     to { opacity: 1; translate: 0 0; }
@@ -1395,7 +1395,7 @@ body.xiangfuren-story {
     .home-page .Home-Sixthpage { padding-top: clamp(100px, 20vw, 200px); }
     .home-page .folk-ninesongs-intro { width: calc(100% - 2 * var(--layout-gutter)); justify-content: center; }
     .home-page .ninesongs-text-circle { margin-inline: auto; }
-    :is(.home-page, .ninesongs-page, .folktales-page) .poem-field { flex-wrap: wrap; justify-content: center; max-width: 100%; gap: 32px 0; }
+    :is(.home-page, .ninesongs-page, .folktales-page, .nursery-page) .poem-field { flex-wrap: wrap; justify-content: center; max-width: 100%; gap: 32px 0; }
     .ninesongs-page { --page-gutter: var(--layout-gutter); }
     .ninesongs-page .song-section .poem-field { width: 100%; }
     .ninesongs-page .song-section .song-heading { max-width: 100%; }
@@ -1414,10 +1414,10 @@ body.xiangfuren-story {
     :is(.xiangjun-story, .xiangfuren-story, .shangui-story, .guoshang-story) .final-illustration { width: 100%; }
 }
 @media (max-width: 600px) {
-    :is(.home-page, .ninesongs-page, .folktales-page) .site-header { justify-content: center; gap: 12px; }
-    :is(.home-page, .ninesongs-page, .folktales-page) .nav { width: 100%; justify-content: center; }
-    :is(.home-page, .ninesongs-page, .folktales-page) .logo small { font-size: clamp(14px, 5vw, 24px); }
-    :is(.home-page, .ninesongs-page, .folktales-page) .logo span { font-size: clamp(16px, 5.5vw, 28px); }
+    :is(.home-page, .ninesongs-page, .folktales-page, .nursery-page) .site-header { justify-content: center; gap: 12px; }
+    :is(.home-page, .ninesongs-page, .folktales-page, .nursery-page) .nav { width: 100%; justify-content: center; }
+    :is(.home-page, .ninesongs-page, .folktales-page, .nursery-page) .logo small { font-size: clamp(14px, 5vw, 24px); }
+    :is(.home-page, .ninesongs-page, .folktales-page, .nursery-page) .logo span { font-size: clamp(16px, 5.5vw, 28px); }
     .home-page .footer { grid-template-columns: minmax(0, 1fr); gap: 28px; }
     .home-page :is(.footer-logo, .footer-menu, .footer-social, .footer-copy) { grid-column: 1; grid-row: auto; justify-self: start; }
     .home-page .footer-social { grid-row: 3; }
@@ -1428,9 +1428,9 @@ body.xiangfuren-story {
     :is(.xiangjun-story, .xiangfuren-story, .shangui-story, .guoshang-story) .story-content { padding-bottom: 220px; }
 }
 @media (max-width: 300px) {
-    :is(.home-page, .ninesongs-page, .folktales-page) .site-header { padding-inline: 8px; }
-    :is(.home-page, .ninesongs-page, .folktales-page) .nav { gap: 8px; }
-    :is(.home-page, .ninesongs-page, .folktales-page) .nav :is(a, button, .lang-label) { font-size: 11px; }
+    :is(.home-page, .ninesongs-page, .folktales-page, .nursery-page) .site-header { padding-inline: 8px; }
+    :is(.home-page, .ninesongs-page, .folktales-page, .nursery-page) .nav { gap: 8px; }
+    :is(.home-page, .ninesongs-page, .folktales-page, .nursery-page) .nav :is(a, button, .lang-label) { font-size: 11px; }
     .home-page .NurseryRhyme-text { width: 100%; }
     .home-page .footer-menu a { font-size: 14px; }
     :is(.xiangjun-story, .xiangfuren-story, .shangui-story, .guoshang-story) .intro-line { font-size: 14px; }
@@ -1438,11 +1438,11 @@ body.xiangfuren-story {
     :is(.xiangjun-story, .xiangfuren-story, .shangui-story, .guoshang-story) .begin-reading { margin-top: 60px; }
 }
 @media (max-height: 450px) {
-    :is(.home-page, .ninesongs-page, .folktales-page) .site-header { position: relative; }
+    :is(.home-page, .ninesongs-page, .folktales-page, .nursery-page) .site-header { position: relative; }
 }
 @media (prefers-reduced-motion: reduce) {
-    :is(.home-page, .ninesongs-page, .folktales-page) .site-header { animation: none; }
-    :is(.home-page, .ninesongs-page, .folktales-page) .nav :is(a, button) { transition: none; translate: none; }
+    :is(.home-page, .ninesongs-page, .folktales-page, .nursery-page) .site-header { animation: none; }
+    :is(.home-page, .ninesongs-page, .folktales-page, .nursery-page) .nav :is(a, button) { transition: none; translate: none; }
 }
 
 /* Shan Gui: line-by-line wind movement, independent of the other stories. */
@@ -2133,3 +2133,44 @@ html:has(body.folk-story) { background: #000; color-scheme: dark; }
  .home-unfold-title::before { display: none; }
  .home-unfold-title > span { clip-path: none; opacity: 1; }
 }
+
+/* Nursery rhyme catalogue: CSS hanging lyric columns. */
+.nursery-page { --ink: #62625f; margin: 0; background: #fff; color: var(--ink); font-family: PingFang, Arial, sans-serif; }
+.nursery-page a { color: inherit; text-decoration: none; }
+.nursery-page .logo { color: #494947; }
+.nursery-page .nav :is(a,.lang-label) { color: var(--ink); }
+.nr-opening { min-height: 100vh; min-height: 100svh; display: grid; place-items: center; padding: 30px 16px; }
+.nursery-page :is(h1,h2) { margin: 0; font: 400 clamp(24px, 3.7vw, 48px)/1.4 "Testtype sketchbook", sans-serif; text-transform: uppercase; text-align: center; letter-spacing: .04em; overflow-wrap: anywhere; }
+.nr-song { padding: 40px clamp(16px, 4vw, 60px) clamp(100px, 15vw, 200px); scroll-margin-top: 140px; }
+.nr-threads { display: flex; align-items: flex-start; justify-content: center; flex-wrap: wrap; gap: 16px clamp(12px, 2vw, 30px); width: fit-content; max-width: 100%; margin: clamp(80px, 11vw, 140px) auto; padding: 36px 18px 25px; border-top: 1px solid #ddd; }
+.nr-thread { position: relative; margin: 0; padding-top: 34px; writing-mode: vertical-rl; text-orientation: upright; font-size: clamp(14px, 1.3vw, 17px); line-height: 1.7; letter-spacing: .25em; transform-origin: top center; transition: transform .6s ease, color .4s ease; }
+.nr-thread::before { content: ""; position: absolute; top: -36px; left: 50%; width: 1px; height: 64px; background: #ddd; }
+.nr-thread span { display: block; }
+.nr-ring { display: block; width: 170px; max-width: 100%; aspect-ratio: 1; margin: 0 auto; transition: scale .3s ease; }
+.nr-ring-type { display: block; position: relative; width: 100%; height: 100%; font: 22px "Testtype sketchbook", sans-serif; animation: nr-turn 24s linear infinite; }
+.nr-ring-type > span { position: absolute; left: 50%; top: 50%; width: 1em; height: 1em; margin: -.5em; text-align: center; transform: rotate(var(--angle)) translateY(-66px); }
+@keyframes nr-turn { to { transform: rotate(360deg); } }
+@media (hover: hover) and (pointer: fine) {
+ .nr-thread:hover { transform: rotate(4deg) translateX(5px); color: #222; }
+ .nr-thread:nth-child(even):hover { transform: rotate(-4deg) translateX(-5px); }
+ .nr-ring:hover { scale: 1.06; }
+ .nr-ring:hover .nr-ring-type { animation-play-state: paused; }
+}
+.nr-thread:focus-visible { transform: rotate(3deg); color: #222; outline: 1px solid #aaa; outline-offset: 6px; }
+.nr-ring:focus-visible .nr-ring-type { animation-play-state: paused; }
+.nr-footer { padding: 38px clamp(20px, 3vw, 42px); background: #050505; color: #aaa; display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 40px; }
+.nr-footer h2 { grid-column: 1 / -1; text-align: left; margin-bottom: 45px; }
+.nr-about { font-size: 14px; line-height: 1.6; margin: 0; align-self: end; }
+.nr-footer nav { display: flex; flex-direction: column; align-items: stretch; text-align: right; gap: 24px; }
+.nr-footer nav a { color: inherit; }
+.nr-footer a:hover { color: #fff; }
+.nursery-page .nr-footer .footer-social { position: static; display: flex; justify-content: flex-end; gap: 18px; }
+.nr-footer .footer-social img { width: 28px; height: 28px; object-fit: contain; }
+.nursery-page a:focus-visible { outline: 1px solid currentColor; outline-offset: 5px; }
+@media (max-width: 650px) {
+ .nr-footer { grid-template-columns: minmax(0, 1fr); }
+ .nr-footer h2 { margin-bottom: 0; }
+ .nr-threads { padding-inline: 8px; gap: 18px 10px; }
+ .nr-thread { font-size: 13px; }
+}
+@media (prefers-reduced-motion: reduce) { .nursery-page * { animation: none !important; transition: none !important; } .nr-thread:hover,.nr-thread:focus-visible { transform: none; } }
