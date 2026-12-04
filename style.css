@@ -3868,9 +3868,9 @@ html:has(body.folk-story) { background: #000; color-scheme: dark; }
     .willow-strand { animation: none; transition: none; }
 }
 
-/* Submission reloads this local anchor with an empty field; no story is sent. */
-.story-write:not(:target) .story-willow { display: none; }
-.story-write:target .willow-strand {
+/* Native reset clears the field in place; button focus reveals the letters. */
+.story-write:not(:has(button[type="reset"]:focus)) .story-willow { display: none; }
+.story-write:has(button[type="reset"]:focus) .willow-strand {
     animation: willow-grow .85s ease-out both;
     animation-timeline: auto;
     animation-range: normal;
@@ -3895,7 +3895,8 @@ footer .footer-collapse span {
     display: inline-block;
     pointer-events: none;
 }
-footer .footer-collapse:focus span {
+footer .footer-collapse:hover span,
+footer .footer-collapse:focus-visible span {
     animation: footer-local-collapse 1.2s cubic-bezier(.4, 0, .85, .7) var(--fall-delay) both;
 }
 footer .footer-collapse:focus { outline: none; }
@@ -3905,6 +3906,7 @@ footer .footer-collapse:focus-visible { outline: 1px dotted currentColor; }
     to { transform: translate(var(--fall-x), var(--fall-y)) rotate(var(--fall-turn)); opacity: .65; }
 }
 @media (prefers-reduced-motion: reduce) {
-    .story-write:target .willow-strand,
-    footer .footer-collapse:focus span { animation: none; }
+    .story-write:has(button[type="reset"]:focus) .willow-strand,
+    footer .footer-collapse:hover span,
+footer .footer-collapse:focus-visible span { animation: none; }
 }
