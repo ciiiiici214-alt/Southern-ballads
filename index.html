@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Southern Ballads</title>
-    <link rel="stylesheet" href="style.css?v=20261204-gallery-sequence">
+    <link rel="stylesheet" href="style.css?v=20261204-war-hover">
 </head>
 <body class="home-page">
     <header class="site-header">
@@ -310,32 +310,125 @@
             </div>
         </section>
         <section class="Home-Sixthpage">
-            <h2>Stories of the War in Changsha</h2>
-            <div class="timeline-wrapper">
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <span class="year">1939</span>
+            <div class="war-home-stage">
+                <h2 aria-label="Stories of the War in Changsha">
+                    <span class="war-title-slot"><span style="--tilt:-8deg">Stories</span></span>
+                    <span class="war-title-slot"><span style="--tilt:0deg">of</span></span>
+                    <span class="war-title-slot"><span style="--tilt:8deg">the</span></span>
+                    <span class="war-title-slot"><span style="--tilt:-8deg">War</span></span>
+                    <span class="war-title-slot"><span style="--tilt:0deg">in</span></span>
+                    <span class="war-title-slot"><span style="--tilt:8deg">Changsha</span></span>
+                </h2>
+                <input type="checkbox" class="visually-hidden" id="ignite-home-timeline">
+                <div class="timeline-wrapper">
+                    <label class="timeline-fuse" for="ignite-home-timeline" aria-label="Ignite or reset the timeline"></label>
+                    <div class="timeline">
+                        <div class="timeline-item" style="--burn-delay:0.0s">
+                            <button class="year" type="button">1939</button>
+                            <img class="year-picture" src="https://res.cloudinary.com/rhpuueep/image/upload/v1796284156/war1.webp" alt="Historical photograph, 1939">
+                        </div>
+                        <div class="timeline-item" style="--burn-delay:0.2s">
+                            <button class="year" type="button">1941</button>
+                            <img class="year-picture" src="https://res.cloudinary.com/rhpuueep/image/upload/v1796284256/war2.webp" alt="Historical photograph, 1941">
+                        </div>
+                        <div class="timeline-item" style="--burn-delay:0.4s">
+                            <button class="year" type="button">1942</button>
+                            <img class="year-picture" src="https://res.cloudinary.com/rhpuueep/image/upload/v1796284314/war3.webp" alt="Historical photograph, 1942">
+                        </div>
+                        <div class="timeline-item" style="--burn-delay:0.6000000000000001s">
+                            <button class="year" type="button">1943</button>
+                            <img class="year-picture" src="https://res.cloudinary.com/rhpuueep/image/upload/v1796284395/war4.webp" alt="Historical photograph, 1943">
+                        </div>
+                        <div class="timeline-item" style="--burn-delay:0.8s">
+                            <button class="year" type="button">1944</button>
+                            <img class="year-picture" src="https://res.cloudinary.com/rhpuueep/image/upload/v1796284458/war5.webp" alt="Historical photograph, 1944">
+                        </div>
                     </div>
-                    <div class="timeline-item">
-                        <span class="year">1941</span>
-                    </div>
-                    <div class="timeline-item">
-                        <span class="year">1942</span>
-                    </div>
-                    <div class="timeline-item">
-                        <span class="year">1943</span>
-                    </div>
-                    <div class="timeline-item">
-                        <span class="year">1944</span>
-                    </div>  
                 </div>
             </div>
             <a href="War.html" class="learn-more">Learn more</a>
-            <div class="story-write">
+            <form class="story-write" id="story-finished" action="index.html#story-finished" method="get" aria-label="Write your story">
                 <h3>Write down the stories you know</h3>
-                <input type="text" placeholder="write something......">
-                <button>Finish</button>
-            </div> 
+                <input type="text" aria-label="Your story" placeholder="write something......" autocomplete="off">
+                <div class="story-willow" aria-label="Southern Ballads">
+                    <span class="willow-slot" style="--order:0;--length:48px">
+                        <i class="willow-left" aria-hidden="true"></i>
+                        <i class="willow-right" aria-hidden="true"></i>
+                        <span class="willow-strand" aria-hidden="true"><span>S</span></span>
+                    </span>
+                    <span class="willow-slot" style="--order:1;--length:71px">
+                        <i class="willow-left" aria-hidden="true"></i>
+                        <i class="willow-right" aria-hidden="true"></i>
+                        <span class="willow-strand" aria-hidden="true"><span>o</span></span>
+                    </span>
+                    <span class="willow-slot" style="--order:2;--length:94px">
+                        <i class="willow-left" aria-hidden="true"></i>
+                        <i class="willow-right" aria-hidden="true"></i>
+                        <span class="willow-strand" aria-hidden="true"><span>u</span></span>
+                    </span>
+                    <span class="willow-slot" style="--order:3;--length:51px">
+                        <i class="willow-left" aria-hidden="true"></i>
+                        <i class="willow-right" aria-hidden="true"></i>
+                        <span class="willow-strand" aria-hidden="true"><span>t</span></span>
+                    </span>
+                    <span class="willow-slot" style="--order:4;--length:74px">
+                        <i class="willow-left" aria-hidden="true"></i>
+                        <i class="willow-right" aria-hidden="true"></i>
+                        <span class="willow-strand" aria-hidden="true"><span>h</span></span>
+                    </span>
+                    <span class="willow-slot" style="--order:5;--length:97px">
+                        <i class="willow-left" aria-hidden="true"></i>
+                        <i class="willow-right" aria-hidden="true"></i>
+                        <span class="willow-strand" aria-hidden="true"><span>e</span></span>
+                    </span>
+                    <span class="willow-slot" style="--order:6;--length:54px">
+                        <i class="willow-left" aria-hidden="true"></i>
+                        <i class="willow-right" aria-hidden="true"></i>
+                        <span class="willow-strand" aria-hidden="true"><span>r</span></span>
+                    </span>
+                    <span class="willow-slot" style="--order:7;--length:77px">
+                        <i class="willow-left" aria-hidden="true"></i>
+                        <i class="willow-right" aria-hidden="true"></i>
+                        <span class="willow-strand" aria-hidden="true"><span>n</span></span>
+                    </span>
+                    <span class="willow-slot" style="--order:9;--length:57px">
+                        <i class="willow-left" aria-hidden="true"></i>
+                        <i class="willow-right" aria-hidden="true"></i>
+                        <span class="willow-strand" aria-hidden="true"><span>B</span></span>
+                    </span>
+                    <span class="willow-slot" style="--order:10;--length:80px">
+                        <i class="willow-left" aria-hidden="true"></i>
+                        <i class="willow-right" aria-hidden="true"></i>
+                        <span class="willow-strand" aria-hidden="true"><span>a</span></span>
+                    </span>
+                    <span class="willow-slot" style="--order:11;--length:103px">
+                        <i class="willow-left" aria-hidden="true"></i>
+                        <i class="willow-right" aria-hidden="true"></i>
+                        <span class="willow-strand" aria-hidden="true"><span>l</span></span>
+                    </span>
+                    <span class="willow-slot" style="--order:12;--length:60px">
+                        <i class="willow-left" aria-hidden="true"></i>
+                        <i class="willow-right" aria-hidden="true"></i>
+                        <span class="willow-strand" aria-hidden="true"><span>l</span></span>
+                    </span>
+                    <span class="willow-slot" style="--order:13;--length:83px">
+                        <i class="willow-left" aria-hidden="true"></i>
+                        <i class="willow-right" aria-hidden="true"></i>
+                        <span class="willow-strand" aria-hidden="true"><span>a</span></span>
+                    </span>
+                    <span class="willow-slot" style="--order:14;--length:106px">
+                        <i class="willow-left" aria-hidden="true"></i>
+                        <i class="willow-right" aria-hidden="true"></i>
+                        <span class="willow-strand" aria-hidden="true"><span>d</span></span>
+                    </span>
+                    <span class="willow-slot" style="--order:15;--length:63px">
+                        <i class="willow-left" aria-hidden="true"></i>
+                        <i class="willow-right" aria-hidden="true"></i>
+                        <span class="willow-strand" aria-hidden="true"><span>s</span></span>
+                    </span>
+                </div>
+                <button type="submit">Finish</button>
+            </form>
         </section>
     </main>
     <footer class="footer">

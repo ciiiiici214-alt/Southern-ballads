@@ -3595,26 +3595,6 @@ html:has(body.folk-story) { background: #000; color-scheme: dark; }
     font-weight: 400;
 }
 
-/* Let the closing title travel from the painting into the black margin. */
-.xiangjun-story .final-picture {
-    overflow: visible;
-    view-timeline-name: --xiangjun-ending;
-    view-timeline-axis: block;
-}
-.xiangjun-story .final-illustration {
-    padding-bottom: 100px;
-}
-@supports (animation-timeline: view()) {
-    .xiangjun-story .final-title {
-        animation: xiangjun-title-descend linear both;
-        animation-timeline: --xiangjun-ending;
-        animation-range: exit 0% exit 90%;
-    }
-}
-@keyframes xiangjun-title-descend {
-    from { translate: 0 0; }
-    to { translate: 0 160px; }
-}
 /* Stronger, staggered breeze in the Shan Gui passage from the reference. */
 @media (prefers-reduced-motion: no-preference) {
     .shangui-story .wind-line {
@@ -3630,4 +3610,301 @@ html:has(body.folk-story) { background: #000; color-scheme: dark; }
 @media (max-width: 650px) {
     .home-gallery-art img:nth-child(odd) { left: 5%; }
     .home-gallery-art img:nth-child(even) { right: 7%; }
+}
+
+/* Closing artwork uses its own scroll reveal, matching the other chapters. */
+.xiangjun-story .final-picture img {
+    opacity: 1;
+    filter: none;
+}
+@supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+        .xiangjun-story .final-picture img {
+            animation: xj-final-clear linear both;
+            animation-timeline: view();
+            animation-range: entry 0% cover 55%;
+        }
+    }
+}
+.war-home-stage {
+    position: relative;
+    --title-fall: 240px;
+}
+.home-page .war-home-stage h2 {
+    margin: 0;
+    line-height: 1.4;
+}
+/* Keep the hover target in place so leaving a falling word cannot stop it. */
+@property --war-released {
+    syntax: "<number>";
+    inherits: true;
+    initial-value: 0;
+}
+.war-title-slot {
+    display: inline-block;
+    --war-released: 0;
+    transition: --war-released .001s steps(1, start) 10s;
+}
+.war-title-slot:hover {
+    --war-released: 1;
+    transition-delay: 0s;
+}
+.war-title-slot > span {
+    display: inline-block;
+    pointer-events: none;
+    transform: translateY(calc((var(--title-fall) + .2em) * var(--war-released)));
+    transition: transform 1.15s cubic-bezier(.4, 0, .85, .6);
+}
+/* Accessible state control, visually hidden rather than a visible checkbox. */
+#ignite-home-timeline {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+.home-page .war-home-stage .timeline-wrapper {
+    position: relative;
+    overflow: visible;
+    margin-top: var(--title-fall);
+    cursor: url("image/match-cursor.png") 57 12, pointer;
+}
+.home-page .war-home-stage .timeline {
+    border: 0;
+}
+.timeline-fuse {
+    position: absolute;
+    z-index: 3;
+    left: 0;
+    right: 0;
+    top: -8px;
+    height: 16px;
+    cursor: inherit;
+}
+.timeline-fuse::after {
+    content: "";
+    position: absolute;
+    inset: 8px 0 auto;
+    height: 1px;
+    background: #62625f;
+}
+.home-page .timeline-item .year {
+    width: 100%;
+    background: none;
+    border: 0;
+    padding: 8px 0;
+    color: inherit;
+    cursor: url("image/match-cursor.png") 57 12, pointer;
+}
+.year-picture {
+    position: absolute;
+    bottom: calc(100% + 30px);
+    left: 50%;
+    width: min(17vw, 200px);
+    height: 125px;
+    object-fit: contain;
+    transform: translate(-50%, 8px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .35s ease, transform .35s ease;
+}
+.timeline-item:has(.year:hover) .year-picture,
+.timeline-item:has(.year:focus-visible) .year-picture {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+#ignite-home-timeline:checked ~ .timeline-wrapper .timeline-fuse::after {
+    animation: home-fuse-burn 10s linear both;
+}
+#ignite-home-timeline:checked ~ .timeline-wrapper .year,
+#ignite-home-timeline:checked ~ .timeline-wrapper .timeline-item::before {
+    animation: home-year-ash 10s linear var(--burn-delay, 0s) both;
+}
+#ignite-home-timeline:focus-visible ~ .timeline-wrapper .timeline-fuse {
+    outline: 1px dashed #62625f;
+}
+@keyframes home-fuse-burn {
+    0%, 100% { opacity: 1; transform: none; filter: none; background: #62625f; box-shadow: none; }
+    5% { background: #dc8c41; box-shadow: 0 0 8px #e8a356; }
+    15% { background: #afa399; filter: blur(1px); }
+    22%, 92% { opacity: 0; transform: translateY(22px); filter: blur(3px); }
+}
+@keyframes home-year-ash {
+    0%, 100% { opacity: 1; transform: none; filter: none; color: inherit; text-shadow: none; }
+    5% { color: #cf7334; text-shadow: 0 0 7px #e2a45e; }
+    15% { color: #aaa; filter: blur(1px); }
+    22%, 92% { opacity: 0; transform: translateY(32px) rotate(5deg); filter: blur(3px); }
+}
+.home-page .timeline-item .year {
+    transition: scale .3s ease, color .3s ease;
+    transform-origin: center;
+}
+.home-page .timeline-item .year:hover,
+.home-page .timeline-item .year:focus-visible {
+    scale: 1.2;
+    color: #a26938;
+}
+@media (prefers-reduced-motion: reduce) {
+    .war-title-slot > span { transition: none; }
+    .year-picture { transition: none; }
+}
+
+/* Match cursor covers the horizontal fuse and every raised year tick. */
+.home-page .war-home-stage .timeline,
+.home-page .war-home-stage .timeline-item,
+.home-page .war-home-stage .timeline-fuse {
+    cursor: url("image/match-cursor.png") 57 12, pointer;
+}
+#ignite-home-timeline:checked ~ .timeline-wrapper .timeline-item::before {
+    animation: home-tick-burn 10s linear var(--burn-delay, 0s) both;
+}
+@keyframes home-tick-burn {
+    0%, 100% { background: #62625f; opacity: 1; filter: none; transform: none; box-shadow: none; }
+    5% { background: #ed9c47; box-shadow: 0 0 8px #e5a153; }
+    15% { background: #aa9683; filter: blur(1px); }
+    22%, 92% { opacity: 0; transform: translateY(20px); filter: blur(3px); }
+}
+/* A native reset clears the writing field; it does not send or store stories. */
+.story-willow {
+    display: flex;
+    justify-content: space-between;
+    width: min(420px, 100%);
+    height: 165px;
+    margin: 0 auto;
+}
+.willow-slot {
+    position: relative;
+    flex: 1;
+    height: 145px;
+}
+.willow-left, .willow-right {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 50%;
+    z-index: 2;
+}
+.willow-left { left: 0; }
+.willow-right { right: 0; }
+.willow-strand {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    height: var(--length);
+    width: 1px;
+    background: #999;
+    transform-origin: top center;
+    pointer-events: none;
+    transition: rotate 1.2s cubic-bezier(.2, .8, .3, 1);
+    animation: willow-grow .85s ease-out both;
+    animation-delay: calc(var(--order) * .12s);
+}
+.willow-strand > span {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    translate: -50% 0;
+    font: 24px "Testtype trackpad", sans-serif;
+    color: #62625f;
+}
+.willow-slot:has(.willow-left:hover) .willow-strand { rotate: 22deg; }
+.willow-slot:has(.willow-right:hover) .willow-strand { rotate: -22deg; }
+@keyframes willow-grow {
+    from { opacity: 0; transform: scaleY(.02) rotate(-8deg); }
+    75% { opacity: 1; transform: scaleY(1.08) rotate(3deg); }
+    to { opacity: 1; transform: scaleY(1) rotate(0); }
+}
+@supports (animation-timeline: view()) {
+    .story-willow { view-timeline-name: --willow; }
+    .willow-strand {
+        animation-timeline: --willow;
+        animation-delay: 0s;
+        animation-range: entry calc(var(--order) * 2%) entry calc(45% + var(--order) * 2%);
+    }
+}
+/* Small, staggered impacts keep the ripples circular and facing the viewer. */
+.ft-raindrop {
+    width: var(--ring-size, 140px);
+    max-width: 24vw;
+}
+.ft-rain-impact i {
+    border-color: #8b9fae;
+    border-width: 1px;
+    box-shadow: 0 1px 2px #708da029, inset 0 1px 2px #fff;
+}
+.ft-rain-impact::before {
+    width: 2px;
+    height: 27px;
+    background: linear-gradient(transparent, #a4b9c9 65%, #6e8da5);
+    animation-timing-function: cubic-bezier(.4, 0, 1, 1);
+}
+@media (prefers-reduced-motion: no-preference) {
+    .nr-thread { animation-name: nr-breeze-strong; animation-duration: 5.5s; }
+    .nr-thread:nth-child(even) { animation-duration: 6.7s; }
+    .nr-thread:hover,
+    .nr-thread:nth-child(even):hover,
+    .nr-thread:focus-visible {
+        color: #343430;
+        animation: nr-touch-strong 2.8s ease-in-out both;
+    }
+}
+@keyframes nr-breeze-strong {
+    from { transform: rotate(-2.3deg) translateX(-5px); }
+    to { transform: rotate(2.3deg) translateX(5px); }
+}
+@keyframes nr-touch-strong {
+    0% { transform: rotate(0); }
+    20% { transform: rotate(7deg); }
+    45% { transform: rotate(-5deg); }
+    70% { transform: rotate(2.5deg); }
+    100% { transform: rotate(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .willow-strand { animation: none; transition: none; }
+}
+
+/* Submission reloads this local anchor with an empty field; no story is sent. */
+.story-write:not(:target) .story-willow { display: none; }
+.story-write:target .willow-strand {
+    animation: willow-grow .85s ease-out both;
+    animation-timeline: auto;
+    animation-range: normal;
+    animation-delay: calc(var(--order) * .12s);
+}
+.story-write { scroll-margin-top: 120px; }
+/* Each clicked word collapses locally using a preset, staggered letter fall. */
+footer .footer-collapse {
+    display: inline-block;
+    vertical-align: baseline;
+    font: inherit;
+    line-height: inherit;
+    color: inherit;
+    border: 0;
+    padding: 0;
+    margin: 0;
+    background: transparent;
+    cursor: pointer;
+    text-align: inherit;
+}
+footer .footer-collapse span {
+    display: inline-block;
+    pointer-events: none;
+}
+footer .footer-collapse:focus span {
+    animation: footer-local-collapse 1.2s cubic-bezier(.4, 0, .85, .7) var(--fall-delay) both;
+}
+footer .footer-collapse:focus { outline: none; }
+footer .footer-collapse:focus-visible { outline: 1px dotted currentColor; }
+@keyframes footer-local-collapse {
+    from { transform: translate(0, 0) rotate(0); }
+    to { transform: translate(var(--fall-x), var(--fall-y)) rotate(var(--fall-turn)); opacity: .65; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .story-write:target .willow-strand,
+    footer .footer-collapse:focus span { animation: none; }
 }
