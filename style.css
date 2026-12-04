@@ -3910,3 +3910,858 @@ footer .footer-collapse:focus-visible { outline: 1px dotted currentColor; }
     footer .footer-collapse:hover span,
 footer .footer-collapse:focus-visible span { animation: none; }
 }
+
+/* Hover restores an aligned reading layout instead of freezing mid-sway. */
+.shangui-story .wind-text:hover .wind-line,
+.shangui-story .wind-text:focus-visible .wind-line {
+    animation: none;
+    translate: none;
+    transform: none;
+    rotate: none;
+}
+.ninesongs-page .song-intro,
+.ninesongs-page .song-intro span,
+.nr-thread, .nr-thread span, .nr-thread:active {
+    cursor: default;
+}
+/* Images dissolve as their upper edge leaves the catalogue stage. */
+@keyframes home-art-rise {
+    0% { transform: translateY(24px); opacity: 1; }
+    65% { opacity: 1; }
+    100% { transform: translateY(calc(-100svh - 100% - 24px)); opacity: 0; }
+}
+footer p:has(.footer-collapse:focus) .footer-collapse span {
+    animation: footer-local-collapse 1.2s cubic-bezier(.4, 0, .85, .7) both;
+    animation-delay: calc(max(var(--word-index) - var(--collapse-origin), var(--collapse-origin) - var(--word-index)) * .045s + var(--fall-delay));
+}
+@media (prefers-reduced-motion: reduce) {
+    footer p:has(.footer-collapse:focus) .footer-collapse span { animation: none; }
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="0"]:focus) {
+    --collapse-origin: 0;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="1"]:focus) {
+    --collapse-origin: 1;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="2"]:focus) {
+    --collapse-origin: 2;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="3"]:focus) {
+    --collapse-origin: 3;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="4"]:focus) {
+    --collapse-origin: 4;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="5"]:focus) {
+    --collapse-origin: 5;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="6"]:focus) {
+    --collapse-origin: 6;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="7"]:focus) {
+    --collapse-origin: 7;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="8"]:focus) {
+    --collapse-origin: 8;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="9"]:focus) {
+    --collapse-origin: 9;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="10"]:focus) {
+    --collapse-origin: 10;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="11"]:focus) {
+    --collapse-origin: 11;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="12"]:focus) {
+    --collapse-origin: 12;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="13"]:focus) {
+    --collapse-origin: 13;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="14"]:focus) {
+    --collapse-origin: 14;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="15"]:focus) {
+    --collapse-origin: 15;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="16"]:focus) {
+    --collapse-origin: 16;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="17"]:focus) {
+    --collapse-origin: 17;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="18"]:focus) {
+    --collapse-origin: 18;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="19"]:focus) {
+    --collapse-origin: 19;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="20"]:focus) {
+    --collapse-origin: 20;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="21"]:focus) {
+    --collapse-origin: 21;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="22"]:focus) {
+    --collapse-origin: 22;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="23"]:focus) {
+    --collapse-origin: 23;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="24"]:focus) {
+    --collapse-origin: 24;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="25"]:focus) {
+    --collapse-origin: 25;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="26"]:focus) {
+    --collapse-origin: 26;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="27"]:focus) {
+    --collapse-origin: 27;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="28"]:focus) {
+    --collapse-origin: 28;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="29"]:focus) {
+    --collapse-origin: 29;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="30"]:focus) {
+    --collapse-origin: 30;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="31"]:focus) {
+    --collapse-origin: 31;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="32"]:focus) {
+    --collapse-origin: 32;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="33"]:focus) {
+    --collapse-origin: 33;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="34"]:focus) {
+    --collapse-origin: 34;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="35"]:focus) {
+    --collapse-origin: 35;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="36"]:focus) {
+    --collapse-origin: 36;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="37"]:focus) {
+    --collapse-origin: 37;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="38"]:focus) {
+    --collapse-origin: 38;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="39"]:focus) {
+    --collapse-origin: 39;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="40"]:focus) {
+    --collapse-origin: 40;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="41"]:focus) {
+    --collapse-origin: 41;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="42"]:focus) {
+    --collapse-origin: 42;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="43"]:focus) {
+    --collapse-origin: 43;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="44"]:focus) {
+    --collapse-origin: 44;
+}
+#collapse-ninesongs-0:has(.footer-collapse[data-order="45"]:focus) {
+    --collapse-origin: 45;
+}
+#collapse-ninesongs-1:has(.footer-collapse[data-order="0"]:focus) {
+    --collapse-origin: 0;
+}
+#collapse-ninesongs-1:has(.footer-collapse[data-order="1"]:focus) {
+    --collapse-origin: 1;
+}
+#collapse-ninesongs-1:has(.footer-collapse[data-order="2"]:focus) {
+    --collapse-origin: 2;
+}
+#collapse-ninesongs-1:has(.footer-collapse[data-order="3"]:focus) {
+    --collapse-origin: 3;
+}
+#collapse-ninesongs-1:has(.footer-collapse[data-order="4"]:focus) {
+    --collapse-origin: 4;
+}
+#collapse-ninesongs-1:has(.footer-collapse[data-order="5"]:focus) {
+    --collapse-origin: 5;
+}
+#collapse-ninesongs-1:has(.footer-collapse[data-order="6"]:focus) {
+    --collapse-origin: 6;
+}
+#collapse-ninesongs-1:has(.footer-collapse[data-order="7"]:focus) {
+    --collapse-origin: 7;
+}
+#collapse-ninesongs-1:has(.footer-collapse[data-order="8"]:focus) {
+    --collapse-origin: 8;
+}
+#collapse-ninesongs-1:has(.footer-collapse[data-order="9"]:focus) {
+    --collapse-origin: 9;
+}
+#collapse-ninesongs-1:has(.footer-collapse[data-order="10"]:focus) {
+    --collapse-origin: 10;
+}
+#collapse-ninesongs-1:has(.footer-collapse[data-order="11"]:focus) {
+    --collapse-origin: 11;
+}
+#collapse-ninesongs-1:has(.footer-collapse[data-order="12"]:focus) {
+    --collapse-origin: 12;
+}
+#collapse-ninesongs-1:has(.footer-collapse[data-order="13"]:focus) {
+    --collapse-origin: 13;
+}
+#collapse-ninesongs-1:has(.footer-collapse[data-order="14"]:focus) {
+    --collapse-origin: 14;
+}
+#collapse-ninesongs-1:has(.footer-collapse[data-order="15"]:focus) {
+    --collapse-origin: 15;
+}
+#collapse-ninesongs-1:has(.footer-collapse[data-order="16"]:focus) {
+    --collapse-origin: 16;
+}
+#collapse-ninesongs-1:has(.footer-collapse[data-order="17"]:focus) {
+    --collapse-origin: 17;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="0"]:focus) {
+    --collapse-origin: 0;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="1"]:focus) {
+    --collapse-origin: 1;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="2"]:focus) {
+    --collapse-origin: 2;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="3"]:focus) {
+    --collapse-origin: 3;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="4"]:focus) {
+    --collapse-origin: 4;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="5"]:focus) {
+    --collapse-origin: 5;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="6"]:focus) {
+    --collapse-origin: 6;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="7"]:focus) {
+    --collapse-origin: 7;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="8"]:focus) {
+    --collapse-origin: 8;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="9"]:focus) {
+    --collapse-origin: 9;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="10"]:focus) {
+    --collapse-origin: 10;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="11"]:focus) {
+    --collapse-origin: 11;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="12"]:focus) {
+    --collapse-origin: 12;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="13"]:focus) {
+    --collapse-origin: 13;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="14"]:focus) {
+    --collapse-origin: 14;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="15"]:focus) {
+    --collapse-origin: 15;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="16"]:focus) {
+    --collapse-origin: 16;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="17"]:focus) {
+    --collapse-origin: 17;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="18"]:focus) {
+    --collapse-origin: 18;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="19"]:focus) {
+    --collapse-origin: 19;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="20"]:focus) {
+    --collapse-origin: 20;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="21"]:focus) {
+    --collapse-origin: 21;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="22"]:focus) {
+    --collapse-origin: 22;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="23"]:focus) {
+    --collapse-origin: 23;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="24"]:focus) {
+    --collapse-origin: 24;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="25"]:focus) {
+    --collapse-origin: 25;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="26"]:focus) {
+    --collapse-origin: 26;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="27"]:focus) {
+    --collapse-origin: 27;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="28"]:focus) {
+    --collapse-origin: 28;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="29"]:focus) {
+    --collapse-origin: 29;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="30"]:focus) {
+    --collapse-origin: 30;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="31"]:focus) {
+    --collapse-origin: 31;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="32"]:focus) {
+    --collapse-origin: 32;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="33"]:focus) {
+    --collapse-origin: 33;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="34"]:focus) {
+    --collapse-origin: 34;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="35"]:focus) {
+    --collapse-origin: 35;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="36"]:focus) {
+    --collapse-origin: 36;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="37"]:focus) {
+    --collapse-origin: 37;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="38"]:focus) {
+    --collapse-origin: 38;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="39"]:focus) {
+    --collapse-origin: 39;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="40"]:focus) {
+    --collapse-origin: 40;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="41"]:focus) {
+    --collapse-origin: 41;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="42"]:focus) {
+    --collapse-origin: 42;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="43"]:focus) {
+    --collapse-origin: 43;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="44"]:focus) {
+    --collapse-origin: 44;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="45"]:focus) {
+    --collapse-origin: 45;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="46"]:focus) {
+    --collapse-origin: 46;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="47"]:focus) {
+    --collapse-origin: 47;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="48"]:focus) {
+    --collapse-origin: 48;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="49"]:focus) {
+    --collapse-origin: 49;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="50"]:focus) {
+    --collapse-origin: 50;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="51"]:focus) {
+    --collapse-origin: 51;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="52"]:focus) {
+    --collapse-origin: 52;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="53"]:focus) {
+    --collapse-origin: 53;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="54"]:focus) {
+    --collapse-origin: 54;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="55"]:focus) {
+    --collapse-origin: 55;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="56"]:focus) {
+    --collapse-origin: 56;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="57"]:focus) {
+    --collapse-origin: 57;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="58"]:focus) {
+    --collapse-origin: 58;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="59"]:focus) {
+    --collapse-origin: 59;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="60"]:focus) {
+    --collapse-origin: 60;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="61"]:focus) {
+    --collapse-origin: 61;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="62"]:focus) {
+    --collapse-origin: 62;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="63"]:focus) {
+    --collapse-origin: 63;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="64"]:focus) {
+    --collapse-origin: 64;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="65"]:focus) {
+    --collapse-origin: 65;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="66"]:focus) {
+    --collapse-origin: 66;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="67"]:focus) {
+    --collapse-origin: 67;
+}
+#collapse-folktales-0:has(.footer-collapse[data-order="68"]:focus) {
+    --collapse-origin: 68;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="0"]:focus) {
+    --collapse-origin: 0;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="1"]:focus) {
+    --collapse-origin: 1;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="2"]:focus) {
+    --collapse-origin: 2;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="3"]:focus) {
+    --collapse-origin: 3;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="4"]:focus) {
+    --collapse-origin: 4;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="5"]:focus) {
+    --collapse-origin: 5;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="6"]:focus) {
+    --collapse-origin: 6;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="7"]:focus) {
+    --collapse-origin: 7;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="8"]:focus) {
+    --collapse-origin: 8;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="9"]:focus) {
+    --collapse-origin: 9;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="10"]:focus) {
+    --collapse-origin: 10;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="11"]:focus) {
+    --collapse-origin: 11;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="12"]:focus) {
+    --collapse-origin: 12;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="13"]:focus) {
+    --collapse-origin: 13;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="14"]:focus) {
+    --collapse-origin: 14;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="15"]:focus) {
+    --collapse-origin: 15;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="16"]:focus) {
+    --collapse-origin: 16;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="17"]:focus) {
+    --collapse-origin: 17;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="18"]:focus) {
+    --collapse-origin: 18;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="19"]:focus) {
+    --collapse-origin: 19;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="20"]:focus) {
+    --collapse-origin: 20;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="21"]:focus) {
+    --collapse-origin: 21;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="22"]:focus) {
+    --collapse-origin: 22;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="23"]:focus) {
+    --collapse-origin: 23;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="24"]:focus) {
+    --collapse-origin: 24;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="25"]:focus) {
+    --collapse-origin: 25;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="26"]:focus) {
+    --collapse-origin: 26;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="27"]:focus) {
+    --collapse-origin: 27;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="28"]:focus) {
+    --collapse-origin: 28;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="29"]:focus) {
+    --collapse-origin: 29;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="30"]:focus) {
+    --collapse-origin: 30;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="31"]:focus) {
+    --collapse-origin: 31;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="32"]:focus) {
+    --collapse-origin: 32;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="33"]:focus) {
+    --collapse-origin: 33;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="34"]:focus) {
+    --collapse-origin: 34;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="35"]:focus) {
+    --collapse-origin: 35;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="36"]:focus) {
+    --collapse-origin: 36;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="37"]:focus) {
+    --collapse-origin: 37;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="38"]:focus) {
+    --collapse-origin: 38;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="39"]:focus) {
+    --collapse-origin: 39;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="40"]:focus) {
+    --collapse-origin: 40;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="41"]:focus) {
+    --collapse-origin: 41;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="42"]:focus) {
+    --collapse-origin: 42;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="43"]:focus) {
+    --collapse-origin: 43;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="44"]:focus) {
+    --collapse-origin: 44;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="45"]:focus) {
+    --collapse-origin: 45;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="46"]:focus) {
+    --collapse-origin: 46;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="47"]:focus) {
+    --collapse-origin: 47;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="48"]:focus) {
+    --collapse-origin: 48;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="49"]:focus) {
+    --collapse-origin: 49;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="50"]:focus) {
+    --collapse-origin: 50;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="51"]:focus) {
+    --collapse-origin: 51;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="52"]:focus) {
+    --collapse-origin: 52;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="53"]:focus) {
+    --collapse-origin: 53;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="54"]:focus) {
+    --collapse-origin: 54;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="55"]:focus) {
+    --collapse-origin: 55;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="56"]:focus) {
+    --collapse-origin: 56;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="57"]:focus) {
+    --collapse-origin: 57;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="58"]:focus) {
+    --collapse-origin: 58;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="59"]:focus) {
+    --collapse-origin: 59;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="60"]:focus) {
+    --collapse-origin: 60;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="61"]:focus) {
+    --collapse-origin: 61;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="62"]:focus) {
+    --collapse-origin: 62;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="63"]:focus) {
+    --collapse-origin: 63;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="64"]:focus) {
+    --collapse-origin: 64;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="65"]:focus) {
+    --collapse-origin: 65;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="66"]:focus) {
+    --collapse-origin: 66;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="67"]:focus) {
+    --collapse-origin: 67;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="68"]:focus) {
+    --collapse-origin: 68;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="69"]:focus) {
+    --collapse-origin: 69;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="70"]:focus) {
+    --collapse-origin: 70;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="71"]:focus) {
+    --collapse-origin: 71;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="72"]:focus) {
+    --collapse-origin: 72;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="73"]:focus) {
+    --collapse-origin: 73;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="74"]:focus) {
+    --collapse-origin: 74;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="75"]:focus) {
+    --collapse-origin: 75;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="76"]:focus) {
+    --collapse-origin: 76;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="77"]:focus) {
+    --collapse-origin: 77;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="78"]:focus) {
+    --collapse-origin: 78;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="79"]:focus) {
+    --collapse-origin: 79;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="80"]:focus) {
+    --collapse-origin: 80;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="81"]:focus) {
+    --collapse-origin: 81;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="82"]:focus) {
+    --collapse-origin: 82;
+}
+#collapse-nurseryrhyme-0:has(.footer-collapse[data-order="83"]:focus) {
+    --collapse-origin: 83;
+}
+#collapse-war-0:has(.footer-collapse[data-order="0"]:focus) {
+    --collapse-origin: 0;
+}
+#collapse-war-0:has(.footer-collapse[data-order="1"]:focus) {
+    --collapse-origin: 1;
+}
+#collapse-war-0:has(.footer-collapse[data-order="2"]:focus) {
+    --collapse-origin: 2;
+}
+#collapse-war-0:has(.footer-collapse[data-order="3"]:focus) {
+    --collapse-origin: 3;
+}
+#collapse-war-0:has(.footer-collapse[data-order="4"]:focus) {
+    --collapse-origin: 4;
+}
+#collapse-war-0:has(.footer-collapse[data-order="5"]:focus) {
+    --collapse-origin: 5;
+}
+#collapse-war-0:has(.footer-collapse[data-order="6"]:focus) {
+    --collapse-origin: 6;
+}
+#collapse-war-0:has(.footer-collapse[data-order="7"]:focus) {
+    --collapse-origin: 7;
+}
+#collapse-war-0:has(.footer-collapse[data-order="8"]:focus) {
+    --collapse-origin: 8;
+}
+#collapse-war-1:has(.footer-collapse[data-order="0"]:focus) {
+    --collapse-origin: 0;
+}
+#collapse-war-1:has(.footer-collapse[data-order="1"]:focus) {
+    --collapse-origin: 1;
+}
+#collapse-war-1:has(.footer-collapse[data-order="2"]:focus) {
+    --collapse-origin: 2;
+}
+#collapse-war-1:has(.footer-collapse[data-order="3"]:focus) {
+    --collapse-origin: 3;
+}
+#collapse-war-1:has(.footer-collapse[data-order="4"]:focus) {
+    --collapse-origin: 4;
+}
+#collapse-war-1:has(.footer-collapse[data-order="5"]:focus) {
+    --collapse-origin: 5;
+}
+#collapse-war-1:has(.footer-collapse[data-order="6"]:focus) {
+    --collapse-origin: 6;
+}
+#collapse-war-1:has(.footer-collapse[data-order="7"]:focus) {
+    --collapse-origin: 7;
+}
+#collapse-war-1:has(.footer-collapse[data-order="8"]:focus) {
+    --collapse-origin: 8;
+}
+#collapse-war-1:has(.footer-collapse[data-order="9"]:focus) {
+    --collapse-origin: 9;
+}
+#collapse-war-1:has(.footer-collapse[data-order="10"]:focus) {
+    --collapse-origin: 10;
+}
+#collapse-war-1:has(.footer-collapse[data-order="11"]:focus) {
+    --collapse-origin: 11;
+}
+#collapse-war-1:has(.footer-collapse[data-order="12"]:focus) {
+    --collapse-origin: 12;
+}
+#collapse-war-1:has(.footer-collapse[data-order="13"]:focus) {
+    --collapse-origin: 13;
+}
+#collapse-war-1:has(.footer-collapse[data-order="14"]:focus) {
+    --collapse-origin: 14;
+}
+#collapse-war-1:has(.footer-collapse[data-order="15"]:focus) {
+    --collapse-origin: 15;
+}
+#collapse-war-1:has(.footer-collapse[data-order="16"]:focus) {
+    --collapse-origin: 16;
+}
+#collapse-war-1:has(.footer-collapse[data-order="17"]:focus) {
+    --collapse-origin: 17;
+}
+#collapse-war-1:has(.footer-collapse[data-order="18"]:focus) {
+    --collapse-origin: 18;
+}
+#collapse-war-1:has(.footer-collapse[data-order="19"]:focus) {
+    --collapse-origin: 19;
+}
+#collapse-war-1:has(.footer-collapse[data-order="20"]:focus) {
+    --collapse-origin: 20;
+}
+#collapse-war-1:has(.footer-collapse[data-order="21"]:focus) {
+    --collapse-origin: 21;
+}
+#collapse-war-1:has(.footer-collapse[data-order="22"]:focus) {
+    --collapse-origin: 22;
+}
+#collapse-war-1:has(.footer-collapse[data-order="23"]:focus) {
+    --collapse-origin: 23;
+}
+#collapse-war-1:has(.footer-collapse[data-order="24"]:focus) {
+    --collapse-origin: 24;
+}
+#collapse-war-1:has(.footer-collapse[data-order="25"]:focus) {
+    --collapse-origin: 25;
+}
+#collapse-war-1:has(.footer-collapse[data-order="26"]:focus) {
+    --collapse-origin: 26;
+}
+#collapse-war-1:has(.footer-collapse[data-order="27"]:focus) {
+    --collapse-origin: 27;
+}
+#collapse-war-1:has(.footer-collapse[data-order="28"]:focus) {
+    --collapse-origin: 28;
+}
+#collapse-war-1:has(.footer-collapse[data-order="29"]:focus) {
+    --collapse-origin: 29;
+}
+#collapse-war-1:has(.footer-collapse[data-order="30"]:focus) {
+    --collapse-origin: 30;
+}
+#collapse-war-1:has(.footer-collapse[data-order="31"]:focus) {
+    --collapse-origin: 31;
+}
+#collapse-war-1:has(.footer-collapse[data-order="32"]:focus) {
+    --collapse-origin: 32;
+}
+#collapse-war-1:has(.footer-collapse[data-order="33"]:focus) {
+    --collapse-origin: 33;
+}
+#collapse-war-1:has(.footer-collapse[data-order="34"]:focus) {
+    --collapse-origin: 34;
+}
+#collapse-war-1:has(.footer-collapse[data-order="35"]:focus) {
+    --collapse-origin: 35;
+}
+#collapse-war-1:has(.footer-collapse[data-order="36"]:focus) {
+    --collapse-origin: 36;
+}
+#collapse-war-1:has(.footer-collapse[data-order="37"]:focus) {
+    --collapse-origin: 37;
+}
+#collapse-war-1:has(.footer-collapse[data-order="38"]:focus) {
+    --collapse-origin: 38;
+}
+#collapse-war-1:has(.footer-collapse[data-order="39"]:focus) {
+    --collapse-origin: 39;
+}
+#collapse-war-1:has(.footer-collapse[data-order="40"]:focus) {
+    --collapse-origin: 40;
+}
+#collapse-war-1:has(.footer-collapse[data-order="41"]:focus) {
+    --collapse-origin: 41;
+}
+#collapse-war-1:has(.footer-collapse[data-order="42"]:focus) {
+    --collapse-origin: 42;
+}
+#collapse-war-1:has(.footer-collapse[data-order="43"]:focus) {
+    --collapse-origin: 43;
+}
+#collapse-war-1:has(.footer-collapse[data-order="44"]:focus) {
+    --collapse-origin: 44;
+}
+#collapse-war-1:has(.footer-collapse[data-order="45"]:focus) {
+    --collapse-origin: 45;
+}
+#collapse-war-1:has(.footer-collapse[data-order="46"]:focus) {
+    --collapse-origin: 46;
+}
+#collapse-war-1:has(.footer-collapse[data-order="47"]:focus) {
+    --collapse-origin: 47;
+}
+#collapse-war-1:has(.footer-collapse[data-order="48"]:focus) {
+    --collapse-origin: 48;
+}
+#collapse-war-1:has(.footer-collapse[data-order="49"]:focus) {
+    --collapse-origin: 49;
+}
